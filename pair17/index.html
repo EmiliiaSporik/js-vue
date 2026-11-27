@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+<main class="card">
+    <p class="brand">COMMUNITY</p>
+    <h1>Створити акаунт</h1>
+    <p class="subtitle">Приєднуйся до нас</p>
+    <form id="register-form" novalidate>
+        <div class="field">
+            <label>Ім'я користувача</label>
+            <input type="text" id="username" placeholder="Наприклад, Іван">
+            <small id="username-error" class="error"></small>
+        </div>
+
+        <div class="field">
+            <label>Електронна пошта</label>
+            <input type="email" id="email" placeholder="name@example.com">
+            <small id="email-error" class="error"></small>
+        </div>
+
+        <div class="file">
+            <label>Пароль</label>
+            <div class="password-row">
+                <input id="password" type="password" placeholder="Мінімум 8 символів">
+                <button id="toggle-password" class="toggle" type="button">👀</button>
+            </div>
+            <small id="password-error" class="error"></small>
+            <div class="strength-track" id="strength-track"><div></div></div>
+            <small id="strength-text">Надійність пароля</small>
+        </div>
+
+        <div class="field">
+            <label>Повіторіть пароль</label>
+            <input id="confirm-password" type="password" placeholder="Введіть пароль ще раз">
+            <small id="confirm-error" class="error"></small>
+        </div>
+
+        <div class="field">
+            <label class="terms"><input id="terms" type="checkbox">Погоджуюсь з умовами</label>
+            <small id="terms-error" class="error"></small>
+        </div>
+
+        <button class="submit" type="submit">Зареєструватись</button>
+        <p id="result"></p>
+    </form>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
